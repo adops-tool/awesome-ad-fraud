@@ -396,6 +396,8 @@ A curated collection of open-source tools, verification platforms, supply chain 
 
 ![web](image/alg_I.png) [Open Measurement SDK (OM SDK)](https://iabtechlab.com/standards/open-measurement-sdk/) - Standardized third-party verification and viewability APIs across web, iOS, Android, and CTV.
 
+![github](image/alg_R.png) [pixellint](https://github.com/aleksUIX/pixellint) - Validator for pixels, postbacks, and conversion API payloads against vendor docs and IAB consent signals.
+
 ![github](image/alg_R.png) [SafeFrame](https://github.com/InteractiveAdvertisingBureau/safeframe) - IAB reference iframe container isolating third-party ad creatives from host page DOM access.
 
 ![github](image/alg_R.png) [SHARC](https://github.com/IABTechLab/SHARC) - IAB Tech Lab's Safe HTML Ad Richmedia Container designed to replace legacy SafeFrame and MRAID containers.
