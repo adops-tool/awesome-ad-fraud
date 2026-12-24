@@ -246,8 +246,6 @@ A curated collection of open-source tools, verification platforms, supply chain 
 
 ![github](image/alg_R.png) [browser-fingerprinting (Countermeasures)](https://github.com/niespodd/browser-fingerprinting) - Technical analysis of commercial bot-protection systems and browser fingerprinting techniques used in evasion research.
 
-![github](image/alg_R.png) [browsers-benchmark](https://github.com/techinz/browsers-benchmark) - Benchmark harness evaluating stealth browser engines against Cloudflare, DataDome, Akamai, and PerimeterX bot checks.
-
 ![github](image/alg_R.png) [camoufox](https://github.com/daijro/camoufox) - Anti-detect Firefox build with patched fingerprints, used to test which browser-level signals current defences catch.
 
 ![github](image/alg_R.png) [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Source-patched stealth Chromium build designed for testing how fingerprint-hardened browsers evade detection checks.
