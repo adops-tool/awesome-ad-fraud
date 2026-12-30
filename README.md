@@ -256,6 +256,8 @@ A curated collection of open-source tools, verification platforms, supply chain 
 
 ![github](image/alg_R.png) [httpcloak](https://github.com/sardanioss/httpcloak) - Go HTTP client replicating browser TLS/HTTP2 fingerprints (JA3/JA4) for testing transport-layer bot defenses.
 
+![github](image/alg_R.png) [mimicry](https://github.com/roachadam/mimicry) - Go HTTP client with Python and Node SDKs that reproduces browser TLS, HTTP/2 and HTTP/3 fingerprints for testing transport-layer bot defenses.
+
 ![github](image/alg_R.png) [nodriver](https://github.com/ultrafunkamsterdam/nodriver) - Chrome DevTools Protocol automation framework that avoids WebDriver artefacts, succeeding undetected-chromedriver.
 
 ![github](image/alg_R.png) [patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright) - Patched Playwright build that removes automation leaks, giving detection teams a maintained evasion target.
